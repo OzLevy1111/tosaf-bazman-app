@@ -29,10 +29,11 @@ streamlit run app.py
 ## בדיקה
 
 ```bash
-python scripts/check_risk_view.py
+python scripts/check_risk_view.py      # הציון במסך "ויטמין D" זהה למודל (26 בדיקות)
+python scripts/check_100_people.py     # 110 אנשים עוברים את כל האפליקציה (כ-15 שניות)
 ```
 
-בודק שהציון במסך "ויטמין D" זהה למודל (26 בדיקות).
+מריצים אחרי כל שינוי. העותק הזה מתעדכן מהריפו של הצוות.
 
 ## מה יש בתיקייה
 
@@ -48,7 +49,7 @@ python scripts/check_risk_view.py
 ├── assets/                הלוגו והאייקונים
 ├── models/vitd_low_logreg.joblib   המודל המאומן
 ├── data/                  הטבלאות שהאפליקציה קוראת (כללי תזמון, מחקרים, NHANES נקי)
-└── scripts/check_risk_view.py      בדיקת מסך ויטמין D
+└── scripts/               בדיקות: מסך ויטמין D, ו-110 אנשים שעוברים את כל האפליקציה
 ```
 
 ## הצוות
